@@ -1,0 +1,1459 @@
+[
+  {
+    "id": "branch-1",
+    "category": "branch",
+    "title": "条件が成り立つとき",
+    "code": [
+      "int main(void) {",
+      "  int x = 3;",
+      "  if (x < 5) {",
+      "    x = x + 2;",
+      "  } else {",
+      "    x = x - 1;",
+      "  }",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "x に初期値を代入します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "3 < 5 は真です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "選ばれた分岐だけを実行します。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "x": 5
+        },
+        "output": "5",
+        "explanation": "x の値を出力します。"
+      }
+    ],
+    "answer": "5",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "1"
+    ],
+    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。"
+  },
+  {
+    "id": "branch-2",
+    "category": "branch",
+    "title": "条件が成り立たないとき",
+    "code": [
+      "int main(void) {",
+      "  int x = 8;",
+      "  if (x < 5) {",
+      "    x = x + 2;",
+      "  } else {",
+      "    x = x - 1;",
+      "  }",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 8
+        },
+        "output": "",
+        "explanation": "x に初期値を代入します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 8
+        },
+        "output": "",
+        "explanation": "8 < 5 は偽です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 7
+        },
+        "output": "",
+        "explanation": "選ばれた分岐だけを実行します。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "x": 7
+        },
+        "output": "7",
+        "explanation": "x の値を出力します。"
+      }
+    ],
+    "answer": "7",
+    "options": [
+      "8",
+      "11",
+      "6",
+      "7"
+    ],
+    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。"
+  },
+  {
+    "id": "branch-3",
+    "category": "branch",
+    "title": "条件が等しいとき",
+    "code": [
+      "int main(void) {",
+      "  int x = 5;",
+      "  if (x < 5) {",
+      "    x = x + 2;",
+      "  } else {",
+      "    x = x - 1;",
+      "  }",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "x に初期値を代入します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "5 < 5 は偽です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 4
+        },
+        "output": "",
+        "explanation": "選ばれた分岐だけを実行します。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "x": 4
+        },
+        "output": "4",
+        "explanation": "x の値を出力します。"
+      }
+    ],
+    "answer": "4",
+    "options": [
+      "8",
+      "3",
+      "4",
+      "5"
+    ],
+    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。"
+  },
+  {
+    "id": "branch-4",
+    "category": "branch",
+    "title": "余りで偶数を判定",
+    "code": [
+      "int main(void) {",
+      "  int x = 7;",
+      "  if (x % 2 == 0) {",
+      "    printf(\"even\");",
+      "  } else {",
+      "    printf(\"odd\");",
+      "  }",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 7
+        },
+        "output": "",
+        "explanation": "x は 7 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 7
+        },
+        "output": "",
+        "explanation": "7 を 2 で割った余りは 1。条件は偽です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 7
+        },
+        "output": "odd",
+        "explanation": "else 側だけを実行します。"
+      }
+    ],
+    "answer": "odd",
+    "options": [
+      "何も表示されない",
+      "odd",
+      "even",
+      "7"
+    ],
+    "tip": "% は割り算の余りです。== は等しいかどうかの比較です。"
+  },
+  {
+    "id": "branch-5",
+    "category": "branch",
+    "title": "2つの条件を合わせる",
+    "code": [
+      "int main(void) {",
+      "  int x = 6;",
+      "  if (x >= 3 && x < 6) {",
+      "    printf(\"A\");",
+      "  } else {",
+      "    printf(\"B\");",
+      "  }",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 6
+        },
+        "output": "",
+        "explanation": "x に 6 を代入します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 6
+        },
+        "output": "",
+        "explanation": "6 >= 3 は真、6 < 6 は偽。&& は両方が真のときだけ真です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 6
+        },
+        "output": "B",
+        "explanation": "条件全体が偽なので B を出力します。"
+      }
+    ],
+    "answer": "B",
+    "options": [
+      "B",
+      "A",
+      "AB",
+      "6"
+    ],
+    "tip": "&& は「かつ」。条件を1つずつ確認しましょう。"
+  },
+  {
+    "id": "loop-1",
+    "category": "loop",
+    "title": "1 から 3 までの合計",
+    "code": [
+      "int main(void) {",
+      "  int sum = 0;",
+      "  for (int i = 1; i <= 3; i++) {",
+      "    sum = sum + i;",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "合計を 0 で初期化します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 0,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "i を 1 で初期化し、条件を確認します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 1,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "sum に 1 を加えて 1 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 1,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "i を 2 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 3,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "sum に 2 を加えて 3 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 3,
+          "i": 3
+        },
+        "output": "",
+        "explanation": "i を 3 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 6,
+          "i": 3
+        },
+        "output": "",
+        "explanation": "sum に 3 を加えて 6 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 6,
+          "i": 4
+        },
+        "output": "",
+        "explanation": "i を 4 に増やします。条件は偽なので終了します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "sum": 6
+        },
+        "output": "6",
+        "explanation": "合計を出力します。i の有効範囲は for 文の中だけです。"
+      }
+    ],
+    "answer": "6",
+    "options": [
+      "3",
+      "9",
+      "4",
+      "6"
+    ],
+    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。"
+  },
+  {
+    "id": "loop-2",
+    "category": "loop",
+    "title": "1 から 4 までの合計",
+    "code": [
+      "int main(void) {",
+      "  int sum = 0;",
+      "  for (int i = 1; i <= 4; i++) {",
+      "    sum = sum + i;",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "合計を 0 で初期化します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 0,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "i を 1 で初期化し、条件を確認します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 1,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "sum に 1 を加えて 1 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 1,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "i を 2 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 3,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "sum に 2 を加えて 3 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 3,
+          "i": 3
+        },
+        "output": "",
+        "explanation": "i を 3 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 6,
+          "i": 3
+        },
+        "output": "",
+        "explanation": "sum に 3 を加えて 6 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 6,
+          "i": 4
+        },
+        "output": "",
+        "explanation": "i を 4 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 10,
+          "i": 4
+        },
+        "output": "",
+        "explanation": "sum に 4 を加えて 10 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 10,
+          "i": 5
+        },
+        "output": "",
+        "explanation": "i を 5 に増やします。条件は偽なので終了します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "sum": 10
+        },
+        "output": "10",
+        "explanation": "合計を出力します。i の有効範囲は for 文の中だけです。"
+      }
+    ],
+    "answer": "10",
+    "options": [
+      "14",
+      "4",
+      "10",
+      "6"
+    ],
+    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。"
+  },
+  {
+    "id": "loop-3",
+    "category": "loop",
+    "title": "1 から 5 までの合計",
+    "code": [
+      "int main(void) {",
+      "  int sum = 0;",
+      "  for (int i = 1; i <= 5; i++) {",
+      "    sum = sum + i;",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "合計を 0 で初期化します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 0,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "i を 1 で初期化し、条件を確認します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 1,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "sum に 1 を加えて 1 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 1,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "i を 2 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 3,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "sum に 2 を加えて 3 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 3,
+          "i": 3
+        },
+        "output": "",
+        "explanation": "i を 3 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 6,
+          "i": 3
+        },
+        "output": "",
+        "explanation": "sum に 3 を加えて 6 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 6,
+          "i": 4
+        },
+        "output": "",
+        "explanation": "i を 4 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 10,
+          "i": 4
+        },
+        "output": "",
+        "explanation": "sum に 4 を加えて 10 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 10,
+          "i": 5
+        },
+        "output": "",
+        "explanation": "i を 5 に増やします。条件は真なので続けます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "sum": 15,
+          "i": 5
+        },
+        "output": "",
+        "explanation": "sum に 5 を加えて 15 にします。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "sum": 15,
+          "i": 6
+        },
+        "output": "",
+        "explanation": "i を 6 に増やします。条件は偽なので終了します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "sum": 15
+        },
+        "output": "15",
+        "explanation": "合計を出力します。i の有効範囲は for 文の中だけです。"
+      }
+    ],
+    "answer": "15",
+    "options": [
+      "5",
+      "15",
+      "10",
+      "20"
+    ],
+    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。"
+  },
+  {
+    "id": "loop-4",
+    "category": "loop",
+    "title": "while で 3 から引く",
+    "code": [
+      "int main(void) {",
+      "  int x = 3;",
+      "  while (x > 0) {",
+      "    x = x - 2;",
+      "  }",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "x を初期化します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "3 > 0 は真です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 1
+        },
+        "output": "",
+        "explanation": "x から 2 を引きます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 1
+        },
+        "output": "",
+        "explanation": "1 > 0 は真です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": -1
+        },
+        "output": "",
+        "explanation": "x から 2 を引きます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": -1
+        },
+        "output": "",
+        "explanation": "-1 > 0 は偽です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": -1
+        },
+        "output": "-1",
+        "explanation": "ループ終了後の x を出力します。"
+      }
+    ],
+    "answer": "-1",
+    "options": [
+      "-1",
+      "1",
+      "-2",
+      "3"
+    ],
+    "tip": "条件は本体を実行する前に判定します。必ず 0 で止まるとは限りません。"
+  },
+  {
+    "id": "loop-5",
+    "category": "loop",
+    "title": "while で 4 から引く",
+    "code": [
+      "int main(void) {",
+      "  int x = 4;",
+      "  while (x > 0) {",
+      "    x = x - 2;",
+      "  }",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 4
+        },
+        "output": "",
+        "explanation": "x を初期化します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 4
+        },
+        "output": "",
+        "explanation": "4 > 0 は真です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 2
+        },
+        "output": "",
+        "explanation": "x から 2 を引きます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 2
+        },
+        "output": "",
+        "explanation": "2 > 0 は真です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 0
+        },
+        "output": "",
+        "explanation": "x から 2 を引きます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 0
+        },
+        "output": "",
+        "explanation": "0 > 0 は偽です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 0
+        },
+        "output": "0",
+        "explanation": "ループ終了後の x を出力します。"
+      }
+    ],
+    "answer": "0",
+    "options": [
+      "2",
+      "-1",
+      "4",
+      "0"
+    ],
+    "tip": "条件は本体を実行する前に判定します。必ず 0 で止まるとは限りません。"
+  },
+  {
+    "id": "array-1",
+    "category": "array",
+    "title": "添字 0 が指す要素",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {4, 7, 9};",
+      "  printf(\"%d\", a[0]);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": "[4, 7, 9]"
+        },
+        "output": "",
+        "explanation": "添字は 0、1、2 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": "[4, 7, 9]"
+        },
+        "output": "4",
+        "explanation": "a[0] は左から 1 番目の要素です。"
+      }
+    ],
+    "answer": "4",
+    "options": [
+      "9",
+      "0",
+      "4",
+      "7"
+    ],
+    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。"
+  },
+  {
+    "id": "array-2",
+    "category": "array",
+    "title": "添字 1 が指す要素",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {4, 7, 9};",
+      "  printf(\"%d\", a[1]);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": "[4, 7, 9]"
+        },
+        "output": "",
+        "explanation": "添字は 0、1、2 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": "[4, 7, 9]"
+        },
+        "output": "7",
+        "explanation": "a[1] は左から 2 番目の要素です。"
+      }
+    ],
+    "answer": "7",
+    "options": [
+      "1",
+      "7",
+      "9",
+      "4"
+    ],
+    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。"
+  },
+  {
+    "id": "array-3",
+    "category": "array",
+    "title": "添字 2 が指す要素",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {4, 7, 9};",
+      "  printf(\"%d\", a[2]);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": "[4, 7, 9]"
+        },
+        "output": "",
+        "explanation": "添字は 0、1、2 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": "[4, 7, 9]"
+        },
+        "output": "9",
+        "explanation": "a[2] は左から 3 番目の要素です。"
+      }
+    ],
+    "answer": "9",
+    "options": [
+      "9",
+      "4",
+      "7",
+      "2"
+    ],
+    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。"
+  },
+  {
+    "id": "array-4",
+    "category": "array",
+    "title": "配列の要素を書き換える",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {2, 4, 6};",
+      "  a[1] = a[0] + a[2];",
+      "  printf(\"%d\", a[1]);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": "[2, 4, 6]"
+        },
+        "output": "",
+        "explanation": "3 つの要素を初期化します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": "[2, 8, 6]"
+        },
+        "output": "",
+        "explanation": "右辺の 2 + 6 を計算し、a[1] に代入します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": "[2, 8, 6]"
+        },
+        "output": "8",
+        "explanation": "更新後の a[1] は 8 です。"
+      }
+    ],
+    "answer": "8",
+    "options": [
+      "4",
+      "6",
+      "12",
+      "8"
+    ],
+    "tip": "代入では先に右辺を計算し、その結果で左辺を更新します。"
+  },
+  {
+    "id": "array-5",
+    "category": "array",
+    "title": "配列をループで足す",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {2, 4, 6};",
+      "  int sum = 0;",
+      "  for (int i = 0; i < 3; i++) {",
+      "    sum += a[i];",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": "[2, 4, 6]"
+        },
+        "output": "",
+        "explanation": "配列を初期化します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "合計を 0 にします。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 0,
+          "i": 0
+        },
+        "output": "",
+        "explanation": "i = 0、条件は真です。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 2,
+          "i": 0
+        },
+        "output": "",
+        "explanation": "a[0] の 2 を加えます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 2,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "i = 1、条件は真です。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 6,
+          "i": 1
+        },
+        "output": "",
+        "explanation": "a[1] の 4 を加えます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 6,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "i = 2、条件は真です。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 12,
+          "i": 2
+        },
+        "output": "",
+        "explanation": "a[2] の 6 を加えます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 12,
+          "i": 3
+        },
+        "output": "",
+        "explanation": "i = 3、条件は偽。a[3] は読みません。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "a": "[2, 4, 6]",
+          "sum": 12
+        },
+        "output": "12",
+        "explanation": "合計 12 を出力します。"
+      }
+    ],
+    "answer": "12",
+    "options": [
+      "10",
+      "14",
+      "12",
+      "6"
+    ],
+    "tip": "i < 3 なので、アクセスする添字は 0、1、2 だけです。"
+  },
+  {
+    "id": "function-1",
+    "category": "function",
+    "title": "引数 2 と戻り値",
+    "code": [
+      "int twice(int n) {",
+      "  return n * 2;",
+      "}",
+      "int main(void) {",
+      "  int x = twice(2);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {},
+        "output": "",
+        "explanation": "twice(2) を呼び出します。x はまだ初期化途中です。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "引数の値が仮引数 n に渡されます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * 2 = 4 を呼び出し元に返します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 4
+        },
+        "output": "",
+        "explanation": "戻り値を x に代入します。n の有効範囲は関数内です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 4
+        },
+        "output": "4",
+        "explanation": "x を出力します。"
+      }
+    ],
+    "answer": "4",
+    "options": [
+      "6",
+      "4",
+      "2",
+      "3"
+    ],
+    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。"
+  },
+  {
+    "id": "function-2",
+    "category": "function",
+    "title": "引数 3 と戻り値",
+    "code": [
+      "int twice(int n) {",
+      "  return n * 2;",
+      "}",
+      "int main(void) {",
+      "  int x = twice(3);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {},
+        "output": "",
+        "explanation": "twice(3) を呼び出します。x はまだ初期化途中です。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "引数の値が仮引数 n に渡されます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 * 2 = 6 を呼び出し元に返します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 6
+        },
+        "output": "",
+        "explanation": "戻り値を x に代入します。n の有効範囲は関数内です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 6
+        },
+        "output": "6",
+        "explanation": "x を出力します。"
+      }
+    ],
+    "answer": "6",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "9"
+    ],
+    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。"
+  },
+  {
+    "id": "function-3",
+    "category": "function",
+    "title": "引数 5 と戻り値",
+    "code": [
+      "int twice(int n) {",
+      "  return n * 2;",
+      "}",
+      "int main(void) {",
+      "  int x = twice(5);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {},
+        "output": "",
+        "explanation": "twice(5) を呼び出します。x はまだ初期化途中です。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "引数の値が仮引数 n に渡されます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "5 * 2 = 10 を呼び出し元に返します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 10
+        },
+        "output": "",
+        "explanation": "戻り値を x に代入します。n の有効範囲は関数内です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 10
+        },
+        "output": "10",
+        "explanation": "x を出力します。"
+      }
+    ],
+    "answer": "10",
+    "options": [
+      "5",
+      "6",
+      "15",
+      "10"
+    ],
+    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。"
+  },
+  {
+    "id": "function-4",
+    "category": "function",
+    "title": "値渡しと変数の範囲",
+    "code": [
+      "void change(int n) {",
+      "  n = 10;",
+      "}",
+      "int main(void) {",
+      "  int x = 3;",
+      "  change(x);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "main の x は 3 です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "x の値をコピーして渡します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "x": 3,
+          "n": 3
+        },
+        "output": "",
+        "explanation": "n は x とは別の変数です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "x": 3,
+          "n": 10
+        },
+        "output": "",
+        "explanation": "n だけを 10 に変更します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "関数から戻ります。x は 3 のままです。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 3
+        },
+        "output": "3",
+        "explanation": "x の値 3 を出力します。"
+      }
+    ],
+    "answer": "3",
+    "options": [
+      "0",
+      "13",
+      "3",
+      "10"
+    ],
+    "tip": "通常の int の引数は値渡しです。仮引数の変更は呼び出し元の変数を変更しません。"
+  },
+  {
+    "id": "function-5",
+    "category": "function",
+    "title": "戻り値を次の呼び出しへ",
+    "code": [
+      "int add(int a, int b) {",
+      "  return a + b;",
+      "}",
+      "int main(void) {",
+      "  int x = add(2, 3);",
+      "  int y = add(x, 4);",
+      "  printf(\"%d\", y);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {},
+        "output": "",
+        "explanation": "add(2, 3) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "a": 2,
+          "b": 3
+        },
+        "output": "",
+        "explanation": "2 と 3 が渡されます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "a": 2,
+          "b": 3
+        },
+        "output": "",
+        "explanation": "5 を返します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "x は 5 です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "add(5, 4) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "x": 5,
+          "a": 5,
+          "b": 4
+        },
+        "output": "",
+        "explanation": "今度は 5 と 4 が渡されます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "x": 5,
+          "a": 5,
+          "b": 4
+        },
+        "output": "",
+        "explanation": "9 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 5,
+          "y": 9
+        },
+        "output": "",
+        "explanation": "y に 9 を代入します。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 5,
+          "y": 9
+        },
+        "output": "9",
+        "explanation": "y を出力します。"
+      }
+    ],
+    "answer": "9",
+    "options": [
+      "14",
+      "9",
+      "5",
+      "4"
+    ],
+    "tip": "呼び出すたびに引数を確認します。戻り値は呼び出し元で使われます。"
+  }
+]
