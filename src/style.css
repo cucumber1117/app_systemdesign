@@ -15,14 +15,14 @@
 header:has(nav:only-child){justify-content:flex-end;min-height:68px}header nav{margin-left:auto}
 @media(max-width:640px){header:has(nav:only-child){align-items:stretch;min-height:0;padding:14px 20px}header nav{margin-left:0}}
 
-/* スマホは短い導入と、見比べやすい分野リストを使う */
+/* ホーム上部はコード例だけにして、分野選択をすぐ見せる */
+@media(min-width:641px){
+  .hero{grid-template-columns:1fr;gap:0;padding:40px 0 34px}
+  .hero-code{width:min(100%,760px);margin-inline:auto}
+}
 @media(max-width:640px){
   main{padding-left:18px;padding-right:18px}
-  .hero{display:block;padding:23px 0 18px;gap:0}
-  .hero>div:first-child{display:block}
-  .hero .eyebrow{font-size:11px;letter-spacing:.04em;margin-bottom:4px}
-  .hero h1{font-size:25px;line-height:1.4;letter-spacing:-.3px;margin:0}
-  .hero .lead,.hero .primary,.hero-meta,.hero-code{display:none}
+  .hero{display:none}
   .progress-strip{display:grid;grid-template-columns:auto minmax(50px,1fr) auto;gap:10px;align-items:center;padding:10px 12px}
   .progress-strip>div:first-child .meta,.progress-strip>div:last-child .meta{display:none}
   .progress-strip strong{display:block;font-size:17px;line-height:1.2;white-space:nowrap}
