@@ -12,6 +12,8 @@
 @media(max-width:640px){.difficulty-picker>div{gap:8px}.difficulty-picker button{padding:11px 9px;min-height:66px;font-size:14px}.category{min-height:240px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
+.app-name{font-size:19px;font-weight:700;letter-spacing:.02em;color:#203232;white-space:nowrap}
+
 /* ホームは進捗と分野選択を中心にする */
 .progress-strip{margin-top:30px}
 .section-heading{margin-top:38px;margin-bottom:16px}
@@ -23,6 +25,7 @@
 .category progress{margin-top:14px}
 .category-bottom{margin-top:12px;padding-top:0}
 @media(max-width:640px){
+  .app-name{font-size:17px}
   .progress-strip{margin-top:18px}
   .section-heading{margin:25px 0 12px}
   .category{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:16px;text-align:left}
