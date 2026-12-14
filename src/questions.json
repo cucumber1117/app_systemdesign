@@ -1455,5 +1455,1096 @@
       "4"
     ],
     "tip": "呼び出すたびに引数を確認します。戻り値は呼び出し元で使われます。"
+  },
+  {
+    "id": "recursion-1",
+    "category": "recursion",
+    "title": "再帰で 1 から 3 を足す",
+    "code": [
+      "int sum(int n) {",
+      "  if (n == 0) return 0;",
+      "  return n + sum(n - 1);",
+      "}",
+      "int main(void) {",
+      "  int x = sum(3);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "main から sum(3) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "n は 3。終了条件を確かめます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 == 0 は偽なので次へ進みます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "sum(2) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "次の呼び出しでは n は 2 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "sum(1) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "次の呼び出しでは n は 1 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "sum(0) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "終了条件に届きました。n は 0 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "0 == 0 は真です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "0 を返します。ここから呼び出し元へ戻ります。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 + 0 を計算し、1 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 + 1 を計算し、3 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 + 3 を計算し、6 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 6
+        },
+        "output": "",
+        "explanation": "戻り値 6 を x に代入します。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 6
+        },
+        "output": "6",
+        "explanation": "x の値を表示します。"
+      }
+    ],
+    "answer": "6",
+    "options": [
+      "6",
+      "3",
+      "0",
+      "9"
+    ],
+    "tip": "呼び出しは n が 0 になるまで進み、return の値は逆順に戻って計算されます。"
+  },
+  {
+    "id": "recursion-2",
+    "category": "recursion",
+    "title": "再帰で階乗を求める",
+    "code": [
+      "int fact(int n) {",
+      "  if (n <= 1) return 1;",
+      "  return n * fact(n - 1);",
+      "}",
+      "int main(void) {",
+      "  int x = fact(3);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "fact(3) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "n は 3 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 <= 1 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 * fact(2) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "fact(2) に入り、n は 2 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 <= 1 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * fact(1) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "fact(1) に入り、n は 1 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 <= 1 は真です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * 1 = 2 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 * 2 = 6 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 6
+        },
+        "output": "",
+        "explanation": "戻り値 6 を x に代入します。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 6
+        },
+        "output": "6",
+        "explanation": "x の値を表示します。"
+      }
+    ],
+    "answer": "6",
+    "options": [
+      "6",
+      "5",
+      "3",
+      "1"
+    ],
+    "tip": "階乗では n * fact(n-1) を計算し、n が 1 になったら呼び出しを止めます。"
+  },
+  {
+    "id": "recursion-3",
+    "category": "recursion",
+    "title": "再帰呼び出しの回数",
+    "code": [
+      "int count(int n) {",
+      "  if (n == 0) return 0;",
+      "  return 1 + count(n - 1);",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", count(4));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "count(4) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "n は 4。終了条件を確かめます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "4 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "count(3) の結果に 1 を足します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "n は 3。さらに呼び出します。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "count(2) の結果に 1 を足します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "n は 2。さらに呼び出します。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "count(1) の結果に 1 を足します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "n は 1。さらに呼び出します。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "count(0) の結果に 1 を足します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "n が 0 になりました。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "終了条件が真なので 0 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 + 0 = 1 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "1 + 1 = 2 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "1 + 2 = 3 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "1 + 3 = 4 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "4",
+        "explanation": "count(4) の結果 4 を表示します。"
+      }
+    ],
+    "answer": "4",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "0"
+    ],
+    "tip": "再帰呼び出しは 4, 3, 2, 1 と進み、count(0) で止まります。"
+  },
+  {
+    "id": "recursion-4",
+    "category": "recursion",
+    "title": "2 の累乗を再帰で求める",
+    "code": [
+      "int pow2(int n) {",
+      "  if (n == 0) return 1;",
+      "  return 2 * pow2(n - 1);",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", pow2(3));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "pow2(3) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "n は 3 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "2 * pow2(2) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "pow2(2) に入ります。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * pow2(1) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "pow2(1) に入ります。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 == 0 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "2 * pow2(0) の結果を待ちます。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "pow2(0) に入ります。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "終了条件が真なので 1 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "2 * 1 = 2 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * 2 = 4 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "2 * 4 = 8 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "8",
+        "explanation": "結果 8 を表示します。"
+      }
+    ],
+    "answer": "8",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "2"
+    ],
+    "tip": "pow2(0) を 1 と決め、呼び出しが戻るたびに 2 倍します。"
+  },
+  {
+    "id": "recursion-5",
+    "category": "recursion",
+    "title": "再帰関数の終了条件",
+    "code": [
+      "int f(int n) {",
+      "  if (n <= 1) return 1;",
+      "  return f(n - 2) + 1;",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", f(5));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "f(5) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "n は 5 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "5 <= 1 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "f(3) の結果に 1 を足します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "n は 3 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 <= 1 は偽です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "f(1) の結果に 1 を足します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "n は 1 です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "終了条件が真なので 1 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "1 + 1 = 2 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "2 + 1 = 3 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "3",
+        "explanation": "結果 3 を表示します。"
+      }
+    ],
+    "answer": "3",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "1"
+    ],
+    "tip": "n を 2 ずつ減らすため、5 → 3 → 1 と進んで終了条件に届きます。"
+  },
+  {
+    "id": "pointer-1",
+    "category": "pointer",
+    "title": "ポインタが指す値",
+    "code": [
+      "int main(void) {",
+      "  int x = 7;",
+      "  int *p = &x;",
+      "  printf(\"%d\", *p);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 7
+        },
+        "output": "",
+        "explanation": "変数 x に 7 を代入します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 7,
+          "p": "xを指す"
+        },
+        "output": "",
+        "explanation": "p に x のアドレスを代入します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 7,
+          "p": "xを指す",
+          "*p": 7
+        },
+        "output": "7",
+        "explanation": "*p は p が指す先、つまり x の値です。"
+      }
+    ],
+    "answer": "7",
+    "options": [
+      "7",
+      "アドレス",
+      "0",
+      "未定義"
+    ],
+    "tip": "&x は x のアドレス、*p は p が指す先にある値です。"
+  },
+  {
+    "id": "pointer-2",
+    "category": "pointer",
+    "title": "ポインタ経由で値を変える",
+    "code": [
+      "int main(void) {",
+      "  int x = 3;",
+      "  int *p = &x;",
+      "  *p = 8;",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "x の初期値は 3 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 3,
+          "p": "xを指す"
+        },
+        "output": "",
+        "explanation": "p は x を指します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 8,
+          "p": "xを指す",
+          "*p": 8
+        },
+        "output": "",
+        "explanation": "*p に 8 を代入するので、指されている x が 8 になります。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 8
+        },
+        "output": "8",
+        "explanation": "変更後の x を表示します。"
+      }
+    ],
+    "answer": "8",
+    "options": [
+      "8",
+      "3",
+      "11",
+      "0"
+    ],
+    "tip": "*p への代入は、p が指している変数 x への代入と同じです。"
+  },
+  {
+    "id": "pointer-3",
+    "category": "pointer",
+    "title": "ポインタを関数へ渡す",
+    "code": [
+      "void set(int *p) {",
+      "  *p = 10;",
+      "}",
+      "int main(void) {",
+      "  int x = 4;",
+      "  set(&x);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {
+          "x": 4
+        },
+        "output": "",
+        "explanation": "x の初期値は 4 です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 4
+        },
+        "output": "",
+        "explanation": "x のアドレスを set に渡します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "x": 4,
+          "p": "xを指す"
+        },
+        "output": "",
+        "explanation": "仮引数 p は呼び出し元の x を指します。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "x": 10,
+          "p": "xを指す",
+          "*p": 10
+        },
+        "output": "",
+        "explanation": "*p に 10 を代入し、x を変更します。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 10
+        },
+        "output": "10",
+        "explanation": "呼び出し元に戻ると x は 10 です。"
+      }
+    ],
+    "answer": "10",
+    "options": [
+      "10",
+      "4",
+      "0",
+      "14"
+    ],
+    "tip": "値そのものではなく x のアドレスを渡しているので、関数内から x を変更できます。"
+  },
+  {
+    "id": "pointer-4",
+    "category": "pointer",
+    "title": "2つのポインタを使って交換",
+    "code": [
+      "int main(void) {",
+      "  int a = 2, b = 5;",
+      "  int *p = &a;",
+      "  int *q = &b;",
+      "  int temp = *p;",
+      "  *p = *q;",
+      "  *q = temp;",
+      "  printf(\"%d\", a);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": 2,
+          "b": 5
+        },
+        "output": "",
+        "explanation": "a は 2、b は 5 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": 2,
+          "b": 5,
+          "p": "aを指す"
+        },
+        "output": "",
+        "explanation": "p は a を指します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": 2,
+          "b": 5,
+          "p": "aを指す",
+          "q": "bを指す"
+        },
+        "output": "",
+        "explanation": "q は b を指します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a": 2,
+          "b": 5,
+          "temp": 2
+        },
+        "output": "",
+        "explanation": "temp に *p、つまり a の値 2 を退避します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "a": 5,
+          "b": 5,
+          "temp": 2
+        },
+        "output": "",
+        "explanation": "*p = *q は a = b と同じで、a は 5 になります。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "a": 5,
+          "b": 2,
+          "temp": 2
+        },
+        "output": "",
+        "explanation": "*q = temp で b は 2 になります。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "a": 5,
+          "b": 2
+        },
+        "output": "5",
+        "explanation": "交換後の a を表示します。"
+      }
+    ],
+    "answer": "5",
+    "options": [
+      "5",
+      "2",
+      "7",
+      "0"
+    ],
+    "tip": "p は a、q は b を指します。退避用 temp を使って値を交換しています。"
+  },
+  {
+    "id": "pointer-5",
+    "category": "pointer",
+    "title": "ポインタで配列の次の要素",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {4, 7, 9};",
+      "  int *p = a;",
+      "  printf(\"%d\", *(p + 1));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a[0]": 4,
+          "a[1]": 7,
+          "a[2]": 9
+        },
+        "output": "",
+        "explanation": "配列 a の要素は順に 4, 7, 9 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a[0]": 4,
+          "a[1]": 7,
+          "a[2]": 9,
+          "p": "a[0]を指す"
+        },
+        "output": "",
+        "explanation": "配列名 a は先頭要素 a[0] を指すポインタとして使えます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a[0]": 4,
+          "a[1]": 7,
+          "a[2]": 9,
+          "p": "a[0]を指す",
+          "*(p+1)": 7
+        },
+        "output": "7",
+        "explanation": "p + 1 は次の要素 a[1] を指し、その値は 7 です。"
+      }
+    ],
+    "answer": "7",
+    "options": [
+      "7",
+      "4",
+      "9",
+      "1"
+    ],
+    "tip": "*(p + 1) は a[1] と同じ要素を読みます。アドレスそのものは出力していません。"
   }
 ]
