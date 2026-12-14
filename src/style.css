@@ -14,3 +14,38 @@
 
 header:has(nav:only-child){justify-content:flex-end;min-height:68px}header nav{margin-left:auto}
 @media(max-width:640px){header:has(nav:only-child){align-items:stretch;min-height:0;padding:14px 20px}header nav{margin-left:0}}
+
+/* スマホは短い導入と、見比べやすい分野リストを使う */
+@media(max-width:640px){
+  main{padding-left:18px;padding-right:18px}
+  .hero{display:block;padding:23px 0 18px;gap:0}
+  .hero>div:first-child{display:block}
+  .hero .eyebrow{font-size:11px;letter-spacing:.04em;margin-bottom:4px}
+  .hero h1{font-size:25px;line-height:1.4;letter-spacing:-.3px;margin:0}
+  .hero .lead,.hero .primary,.hero-meta,.hero-code{display:none}
+  .progress-strip{display:grid;grid-template-columns:auto minmax(50px,1fr) auto;gap:10px;align-items:center;padding:10px 12px}
+  .progress-strip>div:first-child .meta,.progress-strip>div:last-child .meta{display:none}
+  .progress-strip strong{display:block;font-size:17px;line-height:1.2;white-space:nowrap}
+  .progress-strip strong small{font-size:11px}
+  .progress-strip .overall{grid-column:auto;grid-row:auto}
+  .overall span{display:none}
+  .progress-strip>div:last-child{text-align:right;white-space:nowrap}
+  .progress-strip .text-button{font-size:12px;margin:0}
+  .section-heading{display:block;margin:25px 0 12px}
+  .section-heading .eyebrow,.section-heading>p{display:none}
+  .section-heading h2{font-size:19px;line-height:1.4}
+  .category-grid{grid-template-columns:1fr;gap:8px}
+  .category{display:grid;grid-template-columns:42px minmax(0,1fr) auto;grid-template-areas:"icon title count" "icon desc action";align-items:center;gap:2px 11px;min-height:0;padding:11px 12px;text-align:left;border-radius:11px;box-shadow:0 1px 4px #17382d08}
+  .category-top{display:contents}
+  .category .icon{grid-area:icon;width:42px;height:42px;line-height:42px;font-size:23px}
+  .category-top .meta{grid-area:count;font-size:11px;white-space:nowrap}
+  .category>.eyebrow{display:none}
+  .category h3{grid-area:title;font-size:16px;line-height:1.35;margin:0;align-self:end}
+  .category p:not(.eyebrow){grid-area:desc;min-height:0;font-size:12px;line-height:1.45;margin:0;align-self:start}
+  .category progress{display:none}
+  .category-bottom{grid-area:action;display:flex;justify-content:flex-end;align-self:start;margin:0;padding:0;font-size:11px;white-space:nowrap}
+  .category-bottom span{display:none}
+  .category-bottom strong{font-size:11px}
+  .category:hover:not(:disabled){transform:none}
+  .flow{margin-top:26px}
+}
