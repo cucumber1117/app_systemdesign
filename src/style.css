@@ -12,17 +12,33 @@
 @media(max-width:640px){.difficulty-picker>div{gap:8px}.difficulty-picker button{padding:11px 9px;min-height:66px;font-size:14px}.category{min-height:240px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
+/* ホームは進捗と分野選択を中心にする */
+.progress-strip{margin-top:30px}
+.section-heading{margin-top:38px;margin-bottom:16px}
+.section-heading h2{font-size:24px}
+.category{border-radius:12px;box-shadow:0 2px 14px #17382d0a;padding:22px;text-align:left}
+.category-top{display:flex;margin-bottom:12px}
+.category-top h3{font-size:21px}
+.category p:not(.eyebrow){min-height:3em;font-size:14px}
+.category progress{margin-top:14px}
+.category-bottom{margin-top:12px;padding-top:0}
+@media(max-width:640px){
+  .progress-strip{margin-top:18px}
+  .section-heading{margin:25px 0 12px}
+  .category{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:16px;text-align:left}
+  .category-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}
+  .category-top h3,.category h3{font-size:17px;line-height:1.4;margin:0}
+  .category p:not(.eyebrow){min-height:0;font-size:13px;line-height:1.5;margin:0 0 8px}
+  .category progress{display:block;margin-top:2px}
+  .category-bottom{display:flex;justify-content:space-between;margin:8px 0 0;padding:0;font-size:12px}
+  .category-bottom span{display:block}
+}
+
 header:has(nav:only-child){justify-content:flex-end;min-height:68px}header nav{margin-left:auto}
 @media(max-width:640px){header:has(nav:only-child){align-items:stretch;min-height:0;padding:14px 20px}header nav{margin-left:0}}
 
-/* ホーム上部はコード例だけにして、分野選択をすぐ見せる */
-@media(min-width:641px){
-  .hero{grid-template-columns:1fr;gap:0;padding:40px 0 34px}
-  .hero-code{width:min(100%,760px);margin-inline:auto}
-}
 @media(max-width:640px){
   main{padding-left:18px;padding-right:18px}
-  .hero{display:none}
   .progress-strip{display:grid;grid-template-columns:auto minmax(50px,1fr) auto;gap:10px;align-items:center;padding:10px 12px}
   .progress-strip>div:first-child .meta,.progress-strip>div:last-child .meta{display:none}
   .progress-strip strong{display:block;font-size:17px;line-height:1.2;white-space:nowrap}
