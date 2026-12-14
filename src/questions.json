@@ -56,7 +56,8 @@
       "6",
       "1"
     ],
-    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。"
+    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。",
+    "difficulty": "初級"
   },
   {
     "id": "branch-2",
@@ -115,7 +116,8 @@
       "6",
       "7"
     ],
-    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。"
+    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。",
+    "difficulty": "初級"
   },
   {
     "id": "branch-3",
@@ -174,7 +176,8 @@
       "4",
       "5"
     ],
-    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。"
+    "tip": "「<」は等しい場合を含みません。実行されない分岐は飛ばします。",
+    "difficulty": "標準"
   },
   {
     "id": "branch-4",
@@ -224,7 +227,8 @@
       "even",
       "7"
     ],
-    "tip": "% は割り算の余りです。== は等しいかどうかの比較です。"
+    "tip": "% は割り算の余りです。== は等しいかどうかの比較です。",
+    "difficulty": "標準"
   },
   {
     "id": "branch-5",
@@ -274,7 +278,8 @@
       "AB",
       "6"
     ],
-    "tip": "&& は「かつ」。条件を1つずつ確認しましょう。"
+    "tip": "&& は「かつ」。条件を1つずつ確認しましょう。",
+    "difficulty": "挑戦"
   },
   {
     "id": "loop-1",
@@ -378,7 +383,8 @@
       "4",
       "6"
     ],
-    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。"
+    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。",
+    "difficulty": "初級"
   },
   {
     "id": "loop-2",
@@ -500,7 +506,8 @@
       "10",
       "6"
     ],
-    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。"
+    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。",
+    "difficulty": "初級"
   },
   {
     "id": "loop-3",
@@ -640,7 +647,8 @@
       "10",
       "20"
     ],
-    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。"
+    "tip": "初期化 → 条件判定 → 本体 → 更新 → 条件判定の順番です。",
+    "difficulty": "標準"
   },
   {
     "id": "loop-4",
@@ -721,7 +729,8 @@
       "-2",
       "3"
     ],
-    "tip": "条件は本体を実行する前に判定します。必ず 0 で止まるとは限りません。"
+    "tip": "条件は本体を実行する前に判定します。必ず 0 で止まるとは限りません。",
+    "difficulty": "標準"
   },
   {
     "id": "loop-5",
@@ -802,7 +811,8 @@
       "4",
       "0"
     ],
-    "tip": "条件は本体を実行する前に判定します。必ず 0 で止まるとは限りません。"
+    "tip": "条件は本体を実行する前に判定します。必ず 0 で止まるとは限りません。",
+    "difficulty": "挑戦"
   },
   {
     "id": "array-1",
@@ -840,7 +850,8 @@
       "4",
       "7"
     ],
-    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。"
+    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。",
+    "difficulty": "初級"
   },
   {
     "id": "array-2",
@@ -878,7 +889,8 @@
       "9",
       "4"
     ],
-    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。"
+    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。",
+    "difficulty": "初級"
   },
   {
     "id": "array-3",
@@ -916,7 +928,8 @@
       "7",
       "2"
     ],
-    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。"
+    "tip": "配列の添字は 0 から始まります。要素数 3 の配列に a[3] はありません。",
+    "difficulty": "標準"
   },
   {
     "id": "array-4",
@@ -963,7 +976,8 @@
       "12",
       "8"
     ],
-    "tip": "代入では先に右辺を計算し、その結果で左辺を更新します。"
+    "tip": "代入では先に右辺を計算し、その結果で左辺を更新します。",
+    "difficulty": "標準"
   },
   {
     "id": "array-5",
@@ -1085,7 +1099,8 @@
       "12",
       "6"
     ],
-    "tip": "i < 3 なので、アクセスする添字は 0、1、2 だけです。"
+    "tip": "i < 3 なので、アクセスする添字は 0、1、2 だけです。",
+    "difficulty": "挑戦"
   },
   {
     "id": "function-1",
@@ -1148,7 +1163,8 @@
       "2",
       "3"
     ],
-    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。"
+    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。",
+    "difficulty": "初級"
   },
   {
     "id": "function-2",
@@ -1211,7 +1227,8 @@
       "4",
       "9"
     ],
-    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。"
+    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。",
+    "difficulty": "初級"
   },
   {
     "id": "function-3",
@@ -1274,7 +1291,8 @@
       "15",
       "10"
     ],
-    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。"
+    "tip": "関数の定義順に実行するのではなく、main から始め、呼び出された関数へ進みます。",
+    "difficulty": "標準"
   },
   {
     "id": "function-4",
@@ -1350,7 +1368,8 @@
       "3",
       "10"
     ],
-    "tip": "通常の int の引数は値渡しです。仮引数の変更は呼び出し元の変数を変更しません。"
+    "tip": "通常の int の引数は値渡しです。仮引数の変更は呼び出し元の変数を変更しません。",
+    "difficulty": "標準"
   },
   {
     "id": "function-5",
@@ -1454,7 +1473,8 @@
       "5",
       "4"
     ],
-    "tip": "呼び出すたびに引数を確認します。戻り値は呼び出し元で使われます。"
+    "tip": "呼び出すたびに引数を確認します。戻り値は呼び出し元で使われます。",
+    "difficulty": "挑戦"
   },
   {
     "id": "recursion-1",
@@ -1624,7 +1644,8 @@
       "0",
       "9"
     ],
-    "tip": "呼び出しは n が 0 になるまで進み、return の値は逆順に戻って計算されます。"
+    "tip": "呼び出しは n が 0 になるまで進み、return の値は逆順に戻って計算されます。",
+    "difficulty": "初級"
   },
   {
     "id": "recursion-2",
@@ -1762,7 +1783,8 @@
       "3",
       "1"
     ],
-    "tip": "階乗では n * fact(n-1) を計算し、n が 1 になったら呼び出しを止めます。"
+    "tip": "階乗では n * fact(n-1) を計算し、n が 1 になったら呼び出しを止めます。",
+    "difficulty": "初級"
   },
   {
     "id": "recursion-3",
@@ -1945,7 +1967,8 @@
       "5",
       "0"
     ],
-    "tip": "再帰呼び出しは 4, 3, 2, 1 と進み、count(0) で止まります。"
+    "tip": "再帰呼び出しは 4, 3, 2, 1 と進み、count(0) で止まります。",
+    "difficulty": "標準"
   },
   {
     "id": "recursion-4",
@@ -2096,7 +2119,8 @@
       "4",
       "2"
     ],
-    "tip": "pow2(0) を 1 と決め、呼び出しが戻るたびに 2 倍します。"
+    "tip": "pow2(0) を 1 と決め、呼び出しが戻るたびに 2 倍します。",
+    "difficulty": "標準"
   },
   {
     "id": "recursion-5",
@@ -2215,7 +2239,8 @@
       "5",
       "1"
     ],
-    "tip": "n を 2 ずつ減らすため、5 → 3 → 1 と進んで終了条件に届きます。"
+    "tip": "n を 2 ずつ減らすため、5 → 3 → 1 と進んで終了条件に届きます。",
+    "difficulty": "挑戦"
   },
   {
     "id": "pointer-1",
@@ -2265,7 +2290,8 @@
       "0",
       "未定義"
     ],
-    "tip": "&x は x のアドレス、*p は p が指す先にある値です。"
+    "tip": "&x は x のアドレス、*p は p が指す先にある値です。",
+    "difficulty": "初級"
   },
   {
     "id": "pointer-2",
@@ -2324,7 +2350,8 @@
       "11",
       "0"
     ],
-    "tip": "*p への代入は、p が指している変数 x への代入と同じです。"
+    "tip": "*p への代入は、p が指している変数 x への代入と同じです。",
+    "difficulty": "初級"
   },
   {
     "id": "pointer-3",
@@ -2393,7 +2420,8 @@
       "0",
       "14"
     ],
-    "tip": "値そのものではなく x のアドレスを渡しているので、関数内から x を変更できます。"
+    "tip": "値そのものではなく x のアドレスを渡しているので、関数内から x を変更できます。",
+    "difficulty": "標準"
   },
   {
     "id": "pointer-4",
@@ -2489,7 +2517,8 @@
       "7",
       "0"
     ],
-    "tip": "p は a、q は b を指します。退避用 temp を使って値を交換しています。"
+    "tip": "p は a、q は b を指します。退避用 temp を使って値を交換しています。",
+    "difficulty": "標準"
   },
   {
     "id": "pointer-5",
@@ -2545,6 +2574,2235 @@
       "9",
       "1"
     ],
-    "tip": "*(p + 1) は a[1] と同じ要素を読みます。アドレスそのものは出力していません。"
+    "tip": "*(p + 1) は a[1] と同じ要素を読みます。アドレスそのものは出力していません。",
+    "difficulty": "挑戦"
+  },
+  {
+    "id": "branch-6",
+    "category": "branch",
+    "difficulty": "初級",
+    "title": "以上の境界を確かめる",
+    "code": [
+      "int main(void) {",
+      "  int score = 60;",
+      "  if (score >= 60) {",
+      "    printf(\"pass\");",
+      "  } else {",
+      "    printf(\"retry\");",
+      "  }",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "score": 60
+        },
+        "output": "",
+        "explanation": "score は 60 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "score": 60
+        },
+        "output": "",
+        "explanation": "60 >= 60 は真です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "score": 60
+        },
+        "output": "pass",
+        "explanation": "if 側の pass を表示します。"
+      }
+    ],
+    "answer": "pass",
+    "options": [
+      "pass",
+      "retry",
+      "60",
+      "何も表示しない"
+    ],
+    "tip": ">= は右辺と等しい場合も真です。"
+  },
+  {
+    "id": "branch-7",
+    "category": "branch",
+    "difficulty": "標準",
+    "title": "2つの条件を両方確かめる",
+    "code": [
+      "int main(void) {",
+      "  int x = 5;",
+      "  if (x > 3 && x < 6) {",
+      "    printf(\"in\");",
+      "  } else {",
+      "    printf(\"out\");",
+      "  }",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "x は 5 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "5 > 3 と 5 < 6 はどちらも真です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 5
+        },
+        "output": "in",
+        "explanation": "if 側の in を表示します。"
+      }
+    ],
+    "answer": "in",
+    "options": [
+      "in",
+      "out",
+      "5",
+      "何も表示しない"
+    ],
+    "tip": "&& は左右の条件がどちらも真のとき真です。"
+  },
+  {
+    "id": "branch-8",
+    "category": "branch",
+    "difficulty": "標準",
+    "title": "入れ子の条件分岐",
+    "code": [
+      "int main(void) {",
+      "  int x = 2;",
+      "  if (x > 0) {",
+      "    if (x % 2 == 0) {",
+      "      x = x + 4;",
+      "    }",
+      "  }",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 2
+        },
+        "output": "",
+        "explanation": "x の初期値は 2 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 2
+        },
+        "output": "",
+        "explanation": "2 > 0 は真なので内側へ進みます。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 2
+        },
+        "output": "",
+        "explanation": "2 % 2 は 0。条件は真です。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 6
+        },
+        "output": "",
+        "explanation": "x に 4 を足します。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "x": 6
+        },
+        "output": "6",
+        "explanation": "更新後の x を表示します。"
+      }
+    ],
+    "answer": "6",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "0"
+    ],
+    "tip": "内側の if は、外側の条件が真のときに判定します。"
+  },
+  {
+    "id": "branch-9",
+    "category": "branch",
+    "difficulty": "挑戦",
+    "title": "else if の順番",
+    "code": [
+      "int main(void) {",
+      "  int score = 72;",
+      "  if (score >= 80) {",
+      "    printf(\"A\");",
+      "  } else if (score >= 60) {",
+      "    printf(\"B\");",
+      "  } else {",
+      "    printf(\"C\");",
+      "  }",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "score": 72
+        },
+        "output": "",
+        "explanation": "score は 72 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "score": 72
+        },
+        "output": "",
+        "explanation": "72 >= 80 は偽です。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "score": 72
+        },
+        "output": "",
+        "explanation": "72 >= 60 は真です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "score": 72
+        },
+        "output": "B",
+        "explanation": "B を表示し、残りの分岐は実行しません。"
+      }
+    ],
+    "answer": "B",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "72"
+    ],
+    "tip": "上から順に判定し、最初に真になった分岐だけを実行します。"
+  },
+  {
+    "id": "branch-10",
+    "category": "branch",
+    "difficulty": "挑戦",
+    "title": "条件演算子で偶奇を選ぶ",
+    "code": [
+      "int main(void) {",
+      "  int x = 8;",
+      "  char *s = (x % 2 == 0) ? \"even\" : \"odd\";",
+      "  printf(\"%s\", s);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 8
+        },
+        "output": "",
+        "explanation": "x は 8 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 8,
+          "x % 2 == 0": "真",
+          "s": "even"
+        },
+        "output": "",
+        "explanation": "8 % 2 は 0 なので条件は真。s は even です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "s": "even"
+        },
+        "output": "even",
+        "explanation": "s の文字列を表示します。"
+      }
+    ],
+    "answer": "even",
+    "options": [
+      "even",
+      "odd",
+      "8",
+      "コンパイルエラー"
+    ],
+    "tip": "条件演算子は「条件 ? 真の値 : 偽の値」の順です。"
+  },
+  {
+    "id": "loop-6",
+    "category": "loop",
+    "difficulty": "初級",
+    "title": "奇数を足し合わせる",
+    "code": [
+      "int main(void) {",
+      "  int sum = 0;",
+      "  for (int i = 1; i <= 5; i += 2) {",
+      "    sum += i;",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "sum は 0 で始まります。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "i": 1,
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "i=1 は条件を満たします。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 1,
+          "sum": 1
+        },
+        "output": "",
+        "explanation": "1 を足し、sum は 1 です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 3,
+          "sum": 4
+        },
+        "output": "",
+        "explanation": "次の i=3 を足し、sum は 4 です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 5,
+          "sum": 9
+        },
+        "output": "",
+        "explanation": "次の i=5 を足し、sum は 9 です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "i": 7,
+          "sum": 9
+        },
+        "output": "9",
+        "explanation": "i=7 では条件が偽。9 を表示します。"
+      }
+    ],
+    "answer": "9",
+    "options": [
+      "9",
+      "15",
+      "6",
+      "5"
+    ],
+    "tip": "i は 1、3、5 と変化します。最後に条件が偽になる判定も考えます。"
+  },
+  {
+    "id": "loop-7",
+    "category": "loop",
+    "difficulty": "標準",
+    "title": "break で繰り返しを抜ける",
+    "code": [
+      "int main(void) {",
+      "  int x = 0;",
+      "  while (1) {",
+      "    x++;",
+      "    if (x == 3) break;",
+      "  }",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "x": 0
+        },
+        "output": "",
+        "explanation": "x は 0 です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 1
+        },
+        "output": "",
+        "explanation": "1回目で x は 1。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 2
+        },
+        "output": "",
+        "explanation": "2回目で x は 2。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "3回目で x は 3。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 3
+        },
+        "output": "",
+        "explanation": "x == 3 が真なので break します。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 3
+        },
+        "output": "3",
+        "explanation": "while の後で 3 を表示します。"
+      }
+    ],
+    "answer": "3",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "無限に続く"
+    ],
+    "tip": "x が 3 になった時点で break が while を終了させます。"
+  },
+  {
+    "id": "loop-8",
+    "category": "loop",
+    "difficulty": "標準",
+    "title": "continue で偶数を飛ばす",
+    "code": [
+      "int main(void) {",
+      "  int sum = 0;",
+      "  for (int i = 1; i <= 4; i++) {",
+      "    if (i % 2 == 0) continue;",
+      "    sum += i;",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 3,
+        "variables": {
+          "i": 1,
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "i=1 は奇数です。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 1,
+          "sum": 1
+        },
+        "output": "",
+        "explanation": "sum に 1 を足します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 2,
+          "sum": 1
+        },
+        "output": "",
+        "explanation": "i=2 は偶数なので continue。加算しません。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 3,
+          "sum": 4
+        },
+        "output": "",
+        "explanation": "i=3 を加えて sum は 4。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 4,
+          "sum": 4
+        },
+        "output": "",
+        "explanation": "i=4 は偶数なので加算を飛ばします。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "i": 5,
+          "sum": 4
+        },
+        "output": "4",
+        "explanation": "繰り返し後、4 を表示します。"
+      }
+    ],
+    "answer": "4",
+    "options": [
+      "4",
+      "10",
+      "6",
+      "2"
+    ],
+    "tip": "continue は今回の残りの処理を飛ばし、次の更新へ進みます。"
+  },
+  {
+    "id": "loop-9",
+    "category": "loop",
+    "difficulty": "挑戦",
+    "title": "二重ループの回数",
+    "code": [
+      "int main(void) {",
+      "  int count = 0;",
+      "  for (int i = 0; i < 2; i++) {",
+      "    for (int j = 0; j < 3; j++) {",
+      "      count++;",
+      "    }",
+      "  }",
+      "  printf(\"%d\", count);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 3,
+        "variables": {
+          "i": 0,
+          "count": 0
+        },
+        "output": "",
+        "explanation": "外側の1回目です。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 0,
+          "j": 0,
+          "count": 1
+        },
+        "output": "",
+        "explanation": "内側で1回目。count は 1。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 0,
+          "j": 2,
+          "count": 3
+        },
+        "output": "",
+        "explanation": "内側を3回終え、count は 3。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "i": 1,
+          "count": 3
+        },
+        "output": "",
+        "explanation": "外側の2回目が始まります。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 1,
+          "j": 2,
+          "count": 6
+        },
+        "output": "",
+        "explanation": "内側をさらに3回。count は 6。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "count": 6
+        },
+        "output": "6",
+        "explanation": "合計6回を表示します。"
+      }
+    ],
+    "answer": "6",
+    "options": [
+      "6",
+      "5",
+      "3",
+      "2"
+    ],
+    "tip": "内側のループが3回。それが外側の2回分実行されます。"
+  },
+  {
+    "id": "loop-10",
+    "category": "loop",
+    "difficulty": "挑戦",
+    "title": "for の更新後に判定する",
+    "code": [
+      "int main(void) {",
+      "  int sum = 0;",
+      "  for (int i = 5; i > 0; i -= 2) {",
+      "    sum += i;",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 3,
+        "variables": {
+          "i": 5,
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "i=5 は条件を満たします。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 5,
+          "sum": 5
+        },
+        "output": "",
+        "explanation": "5 を足して sum は 5。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 3,
+          "sum": 8
+        },
+        "output": "",
+        "explanation": "i=3 を足して sum は 8。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "i": 1,
+          "sum": 9
+        },
+        "output": "",
+        "explanation": "i=1 を足して sum は 9。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "i": -1,
+          "sum": 9
+        },
+        "output": "9",
+        "explanation": "更新後は i=-1。条件が偽になり、9を表示します。"
+      }
+    ],
+    "answer": "9",
+    "options": [
+      "9",
+      "15",
+      "7",
+      "5"
+    ],
+    "tip": "i は 5 → 3 → 1 と変わります。0以下になったら終了です。"
+  },
+  {
+    "id": "array-6",
+    "category": "array",
+    "difficulty": "初級",
+    "title": "配列の最後の要素",
+    "code": [
+      "int main(void) {",
+      "  int a[4] = {2, 4, 6, 8};",
+      "  printf(\"%d\", a[3]);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a[0]": 2,
+          "a[1]": 4,
+          "a[2]": 6,
+          "a[3]": 8
+        },
+        "output": "",
+        "explanation": "要素は添字0から順に並んでいます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a[3]": 8
+        },
+        "output": "8",
+        "explanation": "a[3] は4番目、値は8です。"
+      }
+    ],
+    "answer": "8",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "3"
+    ],
+    "tip": "4個の要素の添字は 0 から 3 です。"
+  },
+  {
+    "id": "array-7",
+    "category": "array",
+    "difficulty": "標準",
+    "title": "配列要素を入れ替える",
+    "code": [
+      "int main(void) {",
+      "  int a[2] = {3, 9};",
+      "  int temp = a[0];",
+      "  a[0] = a[1];",
+      "  a[1] = temp;",
+      "  printf(\"%d\", a[0]);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a[0]": 3,
+          "a[1]": 9
+        },
+        "output": "",
+        "explanation": "初期値は3と9です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a[0]": 3,
+          "a[1]": 9,
+          "temp": 3
+        },
+        "output": "",
+        "explanation": "a[0] の3を temp に保存します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a[0]": 9,
+          "a[1]": 9,
+          "temp": 3
+        },
+        "output": "",
+        "explanation": "a[0] に a[1] の9を代入します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a[0]": 9,
+          "a[1]": 3
+        },
+        "output": "",
+        "explanation": "temp の3を a[1] に戻します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "a[0]": 9,
+          "a[1]": 3
+        },
+        "output": "9",
+        "explanation": "入れ替え後の a[0] を表示します。"
+      }
+    ],
+    "answer": "9",
+    "options": [
+      "9",
+      "3",
+      "12",
+      "0"
+    ],
+    "tip": "temp に古い a[0] を取っておいてから上書きしています。"
+  },
+  {
+    "id": "array-8",
+    "category": "array",
+    "difficulty": "標準",
+    "title": "配列から最大値を更新",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {4, 8, 5};",
+      "  int max = a[0];",
+      "  for (int i = 1; i < 3; i++) {",
+      "    if (a[i] > max) max = a[i];",
+      "  }",
+      "  printf(\"%d\", max);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 3,
+        "variables": {
+          "a[0]": 4,
+          "max": 4
+        },
+        "output": "",
+        "explanation": "最初の要素4を max にします。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 1,
+          "a[1]": 8,
+          "max": 8
+        },
+        "output": "",
+        "explanation": "8 > 4 は真なので max は8。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 2,
+          "a[2]": 5,
+          "max": 8
+        },
+        "output": "",
+        "explanation": "5 > 8 は偽。max は変わりません。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "max": 8
+        },
+        "output": "8",
+        "explanation": "最大値8を表示します。"
+      }
+    ],
+    "answer": "8",
+    "options": [
+      "8",
+      "5",
+      "4",
+      "17"
+    ],
+    "tip": "各要素を現在の max と比べ、大きいときだけ更新します。"
+  },
+  {
+    "id": "array-9",
+    "category": "array",
+    "difficulty": "挑戦",
+    "title": "配列を逆順にたどる",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {2, 5, 7};",
+      "  int sum = 0;",
+      "  for (int i = 2; i >= 0; i--) {",
+      "    sum += a[i];",
+      "  }",
+      "  printf(\"%d\", sum);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 4,
+        "variables": {
+          "i": 2,
+          "sum": 0
+        },
+        "output": "",
+        "explanation": "添字2から始めます。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 2,
+          "sum": 7
+        },
+        "output": "",
+        "explanation": "a[2] の7を足します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 1,
+          "sum": 12
+        },
+        "output": "",
+        "explanation": "a[1] の5を足します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 0,
+          "sum": 14
+        },
+        "output": "",
+        "explanation": "a[0] の2を足します。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "i": -1,
+          "sum": 14
+        },
+        "output": "14",
+        "explanation": "i が -1 で条件が偽。合計14を表示します。"
+      }
+    ],
+    "answer": "14",
+    "options": [
+      "14",
+      "12",
+      "7",
+      "3"
+    ],
+    "tip": "添字は2、1、0の順ですが、足す要素は同じ3個です。"
+  },
+  {
+    "id": "array-10",
+    "category": "array",
+    "difficulty": "挑戦",
+    "title": "条件に合う配列要素の個数",
+    "code": [
+      "int main(void) {",
+      "  int a[4] = {3, 8, 6, 2};",
+      "  int count = 0;",
+      "  for (int i = 0; i < 4; i++) {",
+      "    if (a[i] >= 6) count++;",
+      "  }",
+      "  printf(\"%d\", count);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 3,
+        "variables": {
+          "count": 0
+        },
+        "output": "",
+        "explanation": "count は0から始まります。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 0,
+          "a[i]": 3,
+          "count": 0
+        },
+        "output": "",
+        "explanation": "3 >= 6 は偽。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 1,
+          "a[i]": 8,
+          "count": 1
+        },
+        "output": "",
+        "explanation": "8 >= 6 は真。1増やします。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 2,
+          "a[i]": 6,
+          "count": 2
+        },
+        "output": "",
+        "explanation": "6 >= 6 も真。2になります。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "i": 3,
+          "a[i]": 2,
+          "count": 2
+        },
+        "output": "",
+        "explanation": "2 >= 6 は偽。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "count": 2
+        },
+        "output": "2",
+        "explanation": "該当数2を表示します。"
+      }
+    ],
+    "answer": "2",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "tip": "6以上の要素は8と6の2個です。"
+  },
+  {
+    "id": "function-6",
+    "category": "function",
+    "difficulty": "初級",
+    "title": "関数の戻り値を使う",
+    "code": [
+      "int cube(int n) {",
+      "  return n * n * n;",
+      "}",
+      "int main(void) {",
+      "  int x = cube(2);",
+      "  printf(\"%d\", x);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "cube(2) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "引数2が n に渡ります。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * 2 * 2 = 8 を返します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 8
+        },
+        "output": "",
+        "explanation": "戻り値8を x に代入します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 8
+        },
+        "output": "8",
+        "explanation": "x を表示します。"
+      }
+    ],
+    "answer": "8",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "2"
+    ],
+    "tip": "cube(2) が返す値を x に代入します。"
+  },
+  {
+    "id": "function-7",
+    "category": "function",
+    "difficulty": "標準",
+    "title": "関数内の条件分岐",
+    "code": [
+      "int larger(int a, int b) {",
+      "  if (a > b) return a;",
+      "  return b;",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", larger(4, 7));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "a": 4,
+          "b": 7
+        },
+        "output": "",
+        "explanation": "larger(4, 7) を呼び出します。"
+      },
+      {
+        "line": 1,
+        "variables": {
+          "a": 4,
+          "b": 7
+        },
+        "output": "",
+        "explanation": "a は4、b は7です。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "a": 4,
+          "b": 7
+        },
+        "output": "",
+        "explanation": "4 > 7 は偽。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": 4,
+          "b": 7
+        },
+        "output": "",
+        "explanation": "b の値7を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "7",
+        "explanation": "戻り値7を表示します。"
+      }
+    ],
+    "answer": "7",
+    "options": [
+      "7",
+      "4",
+      "11",
+      "0"
+    ],
+    "tip": "関数に渡された a と b を比べ、大きい方を返します。"
+  },
+  {
+    "id": "function-8",
+    "category": "function",
+    "difficulty": "標準",
+    "title": "関数を重ねて呼び出す",
+    "code": [
+      "int addOne(int n) {",
+      "  return n + 1;",
+      "}",
+      "int twice(int n) {",
+      "  return n * 2;",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", twice(addOne(3)));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 8,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "内側の addOne(3) を呼びます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "addOne は4を返します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "twice(4) に4が渡ります。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "4 * 2 = 8 を返します。"
+      },
+      {
+        "line": 8,
+        "variables": {},
+        "output": "8",
+        "explanation": "戻り値8を表示します。"
+      }
+    ],
+    "answer": "8",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "4"
+    ],
+    "tip": "内側の addOne(3) を先に計算し、その結果を twice に渡します。"
+  },
+  {
+    "id": "function-9",
+    "category": "function",
+    "difficulty": "挑戦",
+    "title": "関数呼び出しと代入",
+    "code": [
+      "int sub(int a, int b) {",
+      "  return a - b;",
+      "}",
+      "int main(void) {",
+      "  int x = sub(9, 4);",
+      "  int y = sub(x, 2);",
+      "  printf(\"%d\", y);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 5,
+        "variables": {
+          "a": 9,
+          "b": 4
+        },
+        "output": "",
+        "explanation": "sub(9,4) を呼びます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "a": 9,
+          "b": 4
+        },
+        "output": "",
+        "explanation": "9 - 4 = 5 を返します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "x": 5
+        },
+        "output": "",
+        "explanation": "x は5です。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "a": 5,
+          "b": 2,
+          "x": 5
+        },
+        "output": "",
+        "explanation": "次は sub(5,2) を呼びます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "a": 5,
+          "b": 2,
+          "x": 5
+        },
+        "output": "",
+        "explanation": "5 - 2 = 3 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "x": 5,
+          "y": 3
+        },
+        "output": "",
+        "explanation": "y は3です。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 5,
+          "y": 3
+        },
+        "output": "3",
+        "explanation": "y を表示します。"
+      }
+    ],
+    "answer": "3",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "11"
+    ],
+    "tip": "1回目の戻り値を x に入れ、次の呼び出しで使います。"
+  },
+  {
+    "id": "function-10",
+    "category": "function",
+    "difficulty": "挑戦",
+    "title": "値渡しで元の値は変わる？",
+    "code": [
+      "int change(int n) {",
+      "  n = n + 5;",
+      "  return n;",
+      "}",
+      "int main(void) {",
+      "  int x = 2;",
+      "  int y = change(x);",
+      "  printf(\"%d\", x + y);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "x": 2
+        },
+        "output": "",
+        "explanation": "x を5行目で2に初期化しました。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 2,
+          "n": 2
+        },
+        "output": "",
+        "explanation": "値2のコピーが n に渡ります。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "x": 2,
+          "n": 7
+        },
+        "output": "",
+        "explanation": "n は7に変わりますが x は2です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "x": 2,
+          "n": 7
+        },
+        "output": "",
+        "explanation": "7を戻り値として返します。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "x": 2,
+          "y": 7
+        },
+        "output": "",
+        "explanation": "y は7。x は2のままです。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "x": 2,
+          "y": 7
+        },
+        "output": "9",
+        "explanation": "2 + 7 = 9 を表示します。"
+      }
+    ],
+    "answer": "9",
+    "options": [
+      "9",
+      "7",
+      "2",
+      "5"
+    ],
+    "tip": "n は x のコピー。関数から戻っても x は2のままです。"
+  },
+  {
+    "id": "recursion-6",
+    "category": "recursion",
+    "difficulty": "初級",
+    "title": "再帰で 1 から 4 を足す",
+    "code": [
+      "int sum(int n) {",
+      "  if (n == 0) return 0;",
+      "  return n + sum(n - 1);",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", sum(4));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "sum(4) を呼び出します。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "4 は終了条件ではありません。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "sum(3) の結果を待ちます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "sum(0) が終了条件に届き0を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 + 0 = 1 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 + 1 = 3 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 + 3 = 6 を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "4 + 6 = 10 を返します。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "10",
+        "explanation": "結果10を表示します。"
+      }
+    ],
+    "answer": "10",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "0"
+    ],
+    "tip": "終了条件まで呼び出し、戻るときに 4+3+2+1 を計算します。"
+  },
+  {
+    "id": "recursion-7",
+    "category": "recursion",
+    "difficulty": "標準",
+    "title": "階乗 4! を求める",
+    "code": [
+      "int fact(int n) {",
+      "  if (n <= 1) return 1;",
+      "  return n * fact(n - 1);",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", fact(4));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "fact(4) を呼びます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "4 * fact(3) を待ちます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 * fact(2) を待ちます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * fact(1) を待ちます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "終了条件により1を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 * 1 = 2。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 * 2 = 6。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "4 * 6 = 24。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "24",
+        "explanation": "24を表示します。"
+      }
+    ],
+    "answer": "24",
+    "options": [
+      "24",
+      "16",
+      "10",
+      "4"
+    ],
+    "tip": "4 * 3 * 2 * 1 と、終了条件の1を掛けます。"
+  },
+  {
+    "id": "recursion-8",
+    "category": "recursion",
+    "difficulty": "標準",
+    "title": "再帰で重みをつけて計算",
+    "code": [
+      "int f(int n) {",
+      "  if (n == 0) return 0;",
+      "  return n + 2 * f(n - 1);",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", f(3));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "f(3) を呼び出します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "3 + 2*f(2) を計算するため待ちます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "2 + 2*f(1) を待ちます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 + 2*f(0) を待ちます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "f(0) は0を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "f(1)=1 + 2*0 = 1。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "f(2)=2 + 2*1 = 4。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "f(3)=3 + 2*4 = 11。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "11",
+        "explanation": "11を表示します。"
+      }
+    ],
+    "answer": "11",
+    "options": [
+      "11",
+      "9",
+      "6",
+      "5"
+    ],
+    "tip": "戻る順に f(1)=1、f(2)=4、f(3)=11 です。"
+  },
+  {
+    "id": "recursion-9",
+    "category": "recursion",
+    "difficulty": "挑戦",
+    "title": "フィボナッチの小さな値",
+    "code": [
+      "int fib(int n) {",
+      "  if (n <= 1) return n;",
+      "  return fib(n-1) + fib(n-2);",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", fib(4));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "fib(4) を呼びます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "fib(3)+fib(2) を求めます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "fib(3)=fib(2)+fib(1)。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "fib(1) は1を返します。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": 0
+        },
+        "output": "",
+        "explanation": "fib(0) は0を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "fib(2)=1+0=1。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "fib(3)=1+1=2。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 2
+        },
+        "output": "",
+        "explanation": "fib(2)=1。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 4
+        },
+        "output": "",
+        "explanation": "fib(4)=2+1=3。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "3",
+        "explanation": "3を表示します。"
+      }
+    ],
+    "answer": "3",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "tip": "fib(4)=fib(3)+fib(2)=2+1。基底は fib(1)=1、fib(0)=0 です。"
+  },
+  {
+    "id": "recursion-10",
+    "category": "recursion",
+    "difficulty": "挑戦",
+    "title": "再帰で 2 ずつ数える",
+    "code": [
+      "int count(int n) {",
+      "  if (n < 0) return 0;",
+      "  return 1 + count(n - 2);",
+      "}",
+      "int main(void) {",
+      "  printf(\"%d\", count(5));",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 6,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "count(5) を呼びます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "count(3) に進みます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "count(1) に進みます。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "count(-1) に進みます。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "n": -1
+        },
+        "output": "",
+        "explanation": "-1 < 0 は真。0を返します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 1
+        },
+        "output": "",
+        "explanation": "1 + 0 = 1。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 3
+        },
+        "output": "",
+        "explanation": "1 + 1 = 2。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "n": 5
+        },
+        "output": "",
+        "explanation": "1 + 2 = 3。"
+      },
+      {
+        "line": 6,
+        "variables": {},
+        "output": "3",
+        "explanation": "3を表示します。"
+      }
+    ],
+    "answer": "3",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "0"
+    ],
+    "tip": "引数は5→3→1→-1。count(-1) が終了条件です。"
+  },
+  {
+    "id": "pointer-6",
+    "category": "pointer",
+    "difficulty": "初級",
+    "title": "ポインタの指す先を変える",
+    "code": [
+      "int main(void) {",
+      "  int a = 4, b = 9;",
+      "  int *p = &a;",
+      "  p = &b;",
+      "  printf(\"%d\", *p);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": 4,
+          "b": 9
+        },
+        "output": "",
+        "explanation": "a は4、b は9です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": 4,
+          "b": 9,
+          "p": "aを指す"
+        },
+        "output": "",
+        "explanation": "p は a を指します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": 4,
+          "b": 9,
+          "p": "bを指す"
+        },
+        "output": "",
+        "explanation": "p の参照先を b に変更します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a": 4,
+          "b": 9,
+          "p": "bを指す",
+          "*p": 9
+        },
+        "output": "9",
+        "explanation": "*p は b の値9です。"
+      }
+    ],
+    "answer": "9",
+    "options": [
+      "9",
+      "4",
+      "13",
+      "アドレス"
+    ],
+    "tip": "p を b のアドレスに変えたので、*p は b の値です。"
+  },
+  {
+    "id": "pointer-7",
+    "category": "pointer",
+    "difficulty": "標準",
+    "title": "配列ポインタを進める",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {2, 5, 8};",
+      "  int *p = a;",
+      "  p++;",
+      "  printf(\"%d\", *p);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a[0]": 2,
+          "a[1]": 5,
+          "a[2]": 8
+        },
+        "output": "",
+        "explanation": "配列の要素を確認します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "p": "a[0]を指す"
+        },
+        "output": "",
+        "explanation": "p は先頭要素を指します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "p": "a[1]を指す"
+        },
+        "output": "",
+        "explanation": "p++ で次の要素へ進みます。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "p": "a[1]を指す",
+          "*p": 5
+        },
+        "output": "5",
+        "explanation": "次の要素の値5を表示します。"
+      }
+    ],
+    "answer": "5",
+    "options": [
+      "5",
+      "2",
+      "8",
+      "1"
+    ],
+    "tip": "p++ は次の要素を指します。配列では a[1] に進みます。"
+  },
+  {
+    "id": "pointer-8",
+    "category": "pointer",
+    "difficulty": "標準",
+    "title": "ポインタ経由で配列を更新",
+    "code": [
+      "int main(void) {",
+      "  int a[3] = {2, 5, 8};",
+      "  int *p = a;",
+      "  *(p + 1) = 20;",
+      "  printf(\"%d\", a[1]);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a[0]": 2,
+          "a[1]": 5,
+          "a[2]": 8
+        },
+        "output": "",
+        "explanation": "配列の中央は a[1]=5 です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "p": "a[0]を指す"
+        },
+        "output": "",
+        "explanation": "p は配列の先頭です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a[0]": 2,
+          "a[1]": 20,
+          "a[2]": 8,
+          "p": "a[0]を指す"
+        },
+        "output": "",
+        "explanation": "*(p+1) は a[1]。値を20に更新します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a[1]": 20
+        },
+        "output": "20",
+        "explanation": "更新後の a[1] を表示します。"
+      }
+    ],
+    "answer": "20",
+    "options": [
+      "20",
+      "5",
+      "8",
+      "1"
+    ],
+    "tip": "p+1 は a[1] を指すので、その要素が20になります。"
+  },
+  {
+    "id": "pointer-9",
+    "category": "pointer",
+    "difficulty": "挑戦",
+    "title": "関数で2つの値を入れ替える",
+    "code": [
+      "void swap(int *p, int *q) {",
+      "  int t = *p;",
+      "  *p = *q;",
+      "  *q = t;",
+      "}",
+      "int main(void) {",
+      "  int a = 1, b = 6;",
+      "  swap(&a, &b);",
+      "  printf(\"%d\", a);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 7,
+        "variables": {
+          "a": 1,
+          "b": 6
+        },
+        "output": "",
+        "explanation": "a=1、b=6 です。"
+      },
+      {
+        "line": 8,
+        "variables": {
+          "a": 1,
+          "b": 6,
+          "p": "aを指す",
+          "q": "bを指す"
+        },
+        "output": "",
+        "explanation": "a と b のアドレスを渡します。"
+      },
+      {
+        "line": 2,
+        "variables": {
+          "a": 1,
+          "b": 6,
+          "t": 1
+        },
+        "output": "",
+        "explanation": "t に *p、つまり a の1を保存します。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": 6,
+          "b": 6,
+          "t": 1
+        },
+        "output": "",
+        "explanation": "*p=*q で a は6です。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": 6,
+          "b": 1,
+          "t": 1
+        },
+        "output": "",
+        "explanation": "*q=t で b は1です。"
+      },
+      {
+        "line": 9,
+        "variables": {
+          "a": 6,
+          "b": 1
+        },
+        "output": "6",
+        "explanation": "交換後の a=6 を表示します。"
+      }
+    ],
+    "answer": "6",
+    "options": [
+      "6",
+      "1",
+      "7",
+      "0"
+    ],
+    "tip": "p は a、q は b を指します。退避した値も含めて追います。"
+  },
+  {
+    "id": "pointer-10",
+    "category": "pointer",
+    "difficulty": "挑戦",
+    "title": "ポインタを別の変数へ向ける",
+    "code": [
+      "int main(void) {",
+      "  int a = 2, b = 7;",
+      "  int *p = &a;",
+      "  int *q = &b;",
+      "  p = q;",
+      "  *p = 10;",
+      "  printf(\"%d\", a + b);",
+      "  return 0;",
+      "}"
+    ],
+    "steps": [
+      {
+        "line": 2,
+        "variables": {
+          "a": 2,
+          "b": 7
+        },
+        "output": "",
+        "explanation": "a は2、b は7です。"
+      },
+      {
+        "line": 3,
+        "variables": {
+          "a": 2,
+          "b": 7,
+          "p": "aを指す"
+        },
+        "output": "",
+        "explanation": "p は a を指します。"
+      },
+      {
+        "line": 4,
+        "variables": {
+          "a": 2,
+          "b": 7,
+          "p": "aを指す",
+          "q": "bを指す"
+        },
+        "output": "",
+        "explanation": "q は b を指します。"
+      },
+      {
+        "line": 5,
+        "variables": {
+          "a": 2,
+          "b": 7,
+          "p": "bを指す",
+          "q": "bを指す"
+        },
+        "output": "",
+        "explanation": "p=q で p も b を指します。"
+      },
+      {
+        "line": 6,
+        "variables": {
+          "a": 2,
+          "b": 10,
+          "p": "bを指す",
+          "q": "bを指す"
+        },
+        "output": "",
+        "explanation": "*p=10 は b=10 です。"
+      },
+      {
+        "line": 7,
+        "variables": {
+          "a": 2,
+          "b": 10
+        },
+        "output": "12",
+        "explanation": "a+b は2+10=12。"
+      }
+    ],
+    "answer": "12",
+    "options": [
+      "12",
+      "10",
+      "9",
+      "17"
+    ],
+    "tip": "p=q の後は p も b を指すため、*p=10 が b を更新します。"
   }
 ]
