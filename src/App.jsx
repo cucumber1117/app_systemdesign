@@ -30,8 +30,8 @@ export default function App(){
  {view==='about'&&<section className="narrow design-page">
   <p className="eyebrow">学習設計</p>
   <h1>コードを読めるようになるまで</h1>
-  <p className="lead">C言語の基本を学んだ人が、6分野のコードを読み、処理の流れと値の変化を説明できることを目指します。</p>
-  <div className="design-summary"><div><small>対象</small><strong>Cの基本を学んだ大学1年生</strong></div><div><small>できるようになること</small><strong>処理の流れと値の変化を説明する</strong></div><div><small>練習</small><strong>6分野・難易度別の問題</strong></div></div>
+  <p className="lead">C言語の基本を学んだ人が、基本的なコードを理解することを目指します。</p>
+  <div className="design-summary"><div><small>対象</small><strong>Cの基本を学んだ大学1年生</strong></div><div><small>できるようになること</small><strong>基本的なコードを理解する</strong></div><div><small>練習</small><strong>6分野・難易度別の問題</strong></div></div>
   <section className="design-section"><h2>1. 読解の手順を整理する</h2><p>構文ごとに注目点は変わりますが、初めの状態から処理を追い、最後に結果を確かめる流れは共通です。</p><ol className="reading-sequence"><li><b>01</b><strong>初期値</strong><span>変数や配列の最初の状態を確認</span></li><li><b>02</b><strong>処理の流れ</strong><span>条件・繰り返し・関数呼び出しをたどる</span></li><li><b>03</b><strong>状態の変化</strong><span>変数・配列・ポインタ先の値を追う</span></li><li><b>04</b><strong>結果の確認</strong><span>出力・戻り値・最後の状態を確かめる</span></li></ol>
    <h3>分野ごとに注目点を変える</h3><div className="design-grid"><article><h4>条件分岐</h4><p>条件式が真か偽か、どちらの枝を通るか。</p></article><article><h4>繰り返し</h4><p>初期化、判定、処理、更新と終了条件。</p></article><article><h4>配列</h4><p>添字と要素の対応、更新される場所。</p></article><article><h4>関数</h4><p>引数を渡してから戻り値を受け取るまで。</p></article><article><h4>再帰関数</h4><p>終了条件と、呼び出しが戻る順番。</p></article><article><h4>ポインタ</h4><p>アドレスと、指している値の関係。</p></article></div>
   </section>
